@@ -18,6 +18,31 @@ Use `TODO` and `FIXME` comments for code you intend to revisit later. `TODO` is 
 
 Comment lines should be kept to a limit of 80 characters for readability (although you may make an exception for a short comment following some code on the same line).
 
+An example doxygen comment is given below:
+```c++
+/**
+ * @brief This line is to give a quick overview of the add_five function.
+ * @note Sometimes functions are so simple (for example getters) that they only
+ *       need a '@brief' or '@return' comment to explain them.
+ * @warning This is an optional warning tag which might state side effects of add_five.
+ * @details Details gives a more in-depth explaination of the commented function.
+ *          Note that to give a detailed explaination, you can also omit the 
+ *          '@details' tag and simply write on a new line line the following:
+ * Subsequent lines which go into detail about the add_five functions should 
+ * follow the brief explaination and do not need to be indented to match the 
+ * brief text. You can also use the '@details' tag like above.
+ * 
+ * @param arg This line explains what arg is, and if it is a pointer, ownership
+ *            transfer details. Notive how this comment text is indented with
+ *            the start of this comment's text and not the word 'arg'.
+ * @return Any function with a return should state what is return. Also, transfer
+ *         of pointer ownership should also be noted.
+ **/
+int add_five(char *arg) {
+  return static_cast<int>(*arg) + 5;
+}
+```
+
 ## Unit Tests
 
 Unit tests are great: they expose bugs, make sure changes don't break expectations, and can even help in design by forcing you to think clearly and precisely about the interfaces and expected behavior of your code. New classes and features in quickstep should generally have unit tests, and the test coverage should be as complete as possible (i.e. test out all public methods with inputs that will go through all the different paths in your code, including error cases). We use the googletest testing framework (formerly known as gunit or gtest) https://code.google.com/p/googletest/ . Googletest is a great xUnit-style testing framework for C++ which automates a lot of the hard and boring stuff about testing.
