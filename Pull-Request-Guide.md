@@ -11,7 +11,7 @@ You can always read previous pull requests to see how the process goes down. For
 
 ## Making a request
 1. **Make a Description.** Explain the purpose and summary of the changes you made at the header for the PR on github.
-2. **Assign a reviewer.** Reviewers are QuickStep folks who have already submitted a few pull requests themselves.
+2. **Assign a reviewer.** Reviewers are Quickstep folks who have already submitted a few pull requests themselves.
 3. **Keep watching.** Github is fairly pushy when it comes to notifications, so this probably won't be an issue. If nobody has responded within 3 days, comment and link a reviewer with github's '@' syntax.
 
 Happy pulling!
