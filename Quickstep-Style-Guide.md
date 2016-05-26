@@ -1,7 +1,7 @@
 # Quickstep Coding Standards
 
 ## General Code Style
-The Quickstep coding style is closely based on the Google C++ style guide, which you can read at https://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
+The Quickstep coding style is closely based on the Google C++ style guide, which you can read at https://google.github.io/styleguide/cppguide.html
 
 The Google style guide is an excellent guide to writing C++ code that is both high-performance and highly readable and maintainable. We do depart from the style guide in a few areas, though:
 * File naming: Header files have the suffix `.hpp`, source files have the suffix `.cpp`. Files should be named after the main class defined in the file, in `CamelCase`, exactly as the class name is in the source. For example, if you write a class named `MyNewClass`, its sources would be `MyNewClass.hpp` and `MyNewClass.cpp`.
